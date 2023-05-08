@@ -1,4 +1,4 @@
-Checkpoint 1:
+### **Checkpoint 1:**
 
 * As a user, I want to add date and time range and a starting destination option for my itinerary.
 
